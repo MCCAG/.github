@@ -1,5 +1,8 @@
-<p align="center">
-  <strong><a href="https://github.com/orgs/MCCAG/repositories">全部仓库</a></strong> · <a href="https://github.com/MCCAG/MCCAG-v4">编辑器</a> · <a href="https://github.com/MCCAG/MCCAG-v4-Api">API</a> · <a href="https://mccag.cn/">在线制作 ↗</a>
+<div align="center">
+  <a href="https://github.com/orgs/MCCAG/repositories" title="全部仓库"><img align="top" width="23%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-repos.svg" alt="全部仓库"></a>
+  <a href="https://github.com/MCCAG/MCCAG-v4" title="编辑器"><img align="top" width="23%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-editor.svg" alt="编辑器"></a>
+  <a href="https://github.com/MCCAG/MCCAG-v4-Api" title="API"><img align="top" width="23%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-api.svg" alt="API"></a>
+  <a href="https://mccag.cn/" title="在线制作"><img align="top" width="23%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-create.svg" alt="在线制作"></a>
   <br>
   <a href="https://mccag.cn/">
     <picture>
@@ -9,7 +12,7 @@
       <img src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/day-wide.svg" width="100%" alt="MCCAG · 我的世界头像生成器">
     </picture>
   </a>
-</p>
+</div>
 
 <details>
 <summary>模型预览、使用指南与社区</summary>

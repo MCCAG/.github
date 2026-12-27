@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="38" role="img" aria-label="API">
+  <title>API</title>
+  <style>
+    .outline { fill: #cfdef3; }
+    .face { width: calc(100% - 2px); }
+    .top { stop-color: #f8fbff; }
+    .bottom { stop-color: #f0f6ff; }
+    text {
+      font: 600 14px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+      text-rendering: geometricPrecision;
+      fill: #274269;
+      transform: translateX(13px);
+    }
+    @media (prefers-color-scheme: dark) {
+      .outline { fill: #324661; }
+      .top { stop-color: #1b2a40; }
+      .bottom { stop-color: #162438; }
+      text { fill: #dae8ff; }
+    }
+    @media (max-width: 95px) {
+      .icon { display: none; }
+      text { transform: none; font-size: 13px; }
+    }
+    @media (max-width: 60px) { text { font-size: 11.5px; } }
+    @media (min-width: 106px) {
+      .outline { x: 3px; width: calc(100% - 6px); }
+      .face { x: 4px; width: calc(100% - 8px); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="surface" x2="0%" y2="100%">
+      <stop class="top"/>
+      <stop class="bottom" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect class="outline" width="100%" height="31" rx="8"/>
+  <rect class="face" x="1" y="1" height="28" rx="7" fill="url(#surface)"/>
+  <svg x="50%" y="5" overflow="visible" class="icon">
+    <g transform="translate(-26 0)" shape-rendering="crispEdges">
+      <path fill="#49357c" d="M2 3h16v1h1v12h-1v1H2v-1H1V4h1z"/>
+      <path fill="#a793f2" d="M2 4h16v3H2z"/>
+      <path fill="#614da0" d="M2 7h16v9H2z"/>
+      <path fill="#fff" d="M3 5h1v1H3zm2 0h1v1H5zm2 0h1v1H7z"/>
+      <path fill="#a4ffef" d="M4 8h2v1h1v1h1v1h1v1H8v1H7v1H6v1H4v-1h1v-1h1v-1h1v-1H6v-1H5V9H4z"/>
+      <path fill="#ffdd94" d="M10 13h6v2h-6z"/>
+    </g>
+  </svg>
+  <text x="50%" y="20" text-anchor="middle">API</text>
+</svg>

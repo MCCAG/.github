@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="38" role="img" aria-label="全部仓库">
+  <title>全部仓库</title>
+  <style>
+    .outline { fill: #cfdef3; }
+    .face { width: calc(100% - 2px); }
+    .top { stop-color: #f8fbff; }
+    .bottom { stop-color: #f0f6ff; }
+    text {
+      font: 600 14px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+      text-rendering: geometricPrecision;
+      fill: #274269;
+      transform: translateX(13px);
+    }
+    @media (prefers-color-scheme: dark) {
+      .outline { fill: #324661; }
+      .top { stop-color: #1b2a40; }
+      .bottom { stop-color: #162438; }
+      text { fill: #dae8ff; }
+    }
+    @media (max-width: 95px) {
+      .icon { display: none; }
+      text { transform: none; font-size: 13px; }
+    }
+    @media (max-width: 60px) { text { font-size: 11.5px; } }
+    @media (min-width: 106px) {
+      .outline { x: 3px; width: calc(100% - 6px); }
+      .face { x: 4px; width: calc(100% - 8px); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="surface" x2="0%" y2="100%">
+      <stop class="top"/>
+      <stop class="bottom" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect class="outline" width="100%" height="31" rx="8"/>
+  <rect class="face" x="1" y="1" height="28" rx="7" fill="url(#surface)"/>
+  <svg x="50%" y="5" overflow="visible" class="icon">
+    <g transform="translate(-42 0)" shape-rendering="crispEdges">
+      <path fill="#955921" d="M2 4h7v2h9v1h1v10h-1v1H2v-1H1V5h1z"/>
+      <path fill="#ffba53" d="M2 5h6v2h10v9H2z"/>
+      <path fill="#fff7cf" d="M4 8h12v4H4z"/>
+      <path fill="#cb7424" d="M1 9h18v7H1z"/>
+      <path fill="#ffcd5a" d="M2 10h16v6H2z"/>
+      <path fill="#ffe894" d="M2 10h16v1H2zm1 1h6v1H3z"/>
+      <path fill="#ed9832" d="M2 16h16v1H2z"/>
+    </g>
+  </svg>
+  <text x="50%" y="20" text-anchor="middle">全部仓库</text>
+</svg>

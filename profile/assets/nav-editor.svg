@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="38" role="img" aria-label="编辑器">
+  <title>编辑器</title>
+  <style>
+    .outline { fill: #cfdef3; }
+    .face { width: calc(100% - 2px); }
+    .top { stop-color: #f8fbff; }
+    .bottom { stop-color: #f0f6ff; }
+    text {
+      font: 600 14px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+      text-rendering: geometricPrecision;
+      fill: #274269;
+      transform: translateX(13px);
+    }
+    @media (prefers-color-scheme: dark) {
+      .outline { fill: #324661; }
+      .top { stop-color: #1b2a40; }
+      .bottom { stop-color: #162438; }
+      text { fill: #dae8ff; }
+    }
+    @media (max-width: 95px) {
+      .icon { display: none; }
+      text { transform: none; font-size: 13px; }
+    }
+    @media (max-width: 60px) { text { font-size: 11.5px; } }
+    @media (min-width: 106px) {
+      .outline { x: 3px; width: calc(100% - 6px); }
+      .face { x: 4px; width: calc(100% - 8px); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="surface" x2="0%" y2="100%">
+      <stop class="top"/>
+      <stop class="bottom" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect class="outline" width="100%" height="31" rx="8"/>
+  <rect class="face" x="1" y="1" height="28" rx="7" fill="url(#surface)"/>
+  <svg x="50%" y="5" overflow="visible" class="icon">
+    <g transform="translate(-35 0)" shape-rendering="crispEdges">
+      <path fill="#174e59" d="M12 1h4v1h1v1h1v1h1v4h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1H9v1H6v1H1v-5h1v-3h1v-1h1V9h1V8h1V7h1V6h1V5h1V4h1V3h1V2h1z"/>
+      <path fill="#ff96a2" d="M12 2h3v1h1v1h1v1h1v3h-1v1h-2V8h-1V7h-1V6h-1V5h-1V4h-1V3h2z"/>
+      <path fill="#efffff" d="M10 4h1v1h1v1h1v1h1v1h1v1h1v1h-2V9h-1V8h-1V7h-1V6h-1V5H9V4z"/>
+      <path fill="#2dba9f" d="M9 6h1v1h1v1h1v1h1v1h1v1h-1v1h-1v1h-1v1h-1v1H9v1H6v-2H4v-3h1v-1h1V9h1V8h1V7h1z"/>
+      <path fill="#83f9d2" d="M9 6h1v2H9v1H8v1H7v1H6v1H4v-1h1v-1h1V9h1V8h1V7h1z"/>
+      <path fill="#ffdc97" d="M3 12h2v1h1v1h1v1h1v2H5v-2H3z"/>
+    </g>
+  </svg>
+  <text x="50%" y="20" text-anchor="middle">编辑器</text>
+</svg>

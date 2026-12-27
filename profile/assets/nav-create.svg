@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="38" role="img" aria-label="在线制作">
+  <title>在线制作</title>
+  <style>
+    .outline { fill: #1f54b5; }
+    .face { width: calc(100% - 2px); }
+    .top { stop-color: #3472d8; }
+    .bottom { stop-color: #215eca; }
+    text {
+      font: 600 14px "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+      text-rendering: geometricPrecision;
+      fill: #ffffff;
+      transform: translateX(13px);
+    }
+    @media (prefers-color-scheme: dark) {
+      .outline { fill: #2858b8; }
+      .top { stop-color: #356ed1; }
+      .bottom { stop-color: #2059b9; }
+      text { fill: #ffffff; }
+    }
+    @media (max-width: 95px) {
+      .icon { display: none; }
+      text { transform: none; font-size: 13px; }
+    }
+    @media (max-width: 60px) { text { font-size: 11.5px; } }
+    @media (min-width: 106px) {
+      .outline { x: 3px; width: calc(100% - 6px); }
+      .face { x: 4px; width: calc(100% - 8px); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="surface" x2="0%" y2="100%">
+      <stop class="top"/>
+      <stop class="bottom" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect class="outline" width="100%" height="31" rx="8"/>
+  <rect class="face" x="1" y="1" height="28" rx="7" fill="url(#surface)"/>
+  <svg x="50%" y="5" overflow="visible" class="icon">
+    <g transform="translate(-42 0)" shape-rendering="crispEdges">
+      <path fill="#184eae" d="M11 1h3v3h3v3h-3v3h-3v2h-1v1H9v1H8v1H7v1H6v1H5v1H4v1H1v-4h1v-1h1v-1h1v-1h1v-1h1v-1h1V9h1V8h1V7h-1V4h3z"/>
+      <path fill="#fff" d="M9 8h2v2h-1v1H9v1H8v1H7v1H6v1H5v1H4v1H3v-2h1v-1h1v-1h1v-1h1v-1h1v-1h1z"/>
+      <path fill="#ffda67" d="M12 0h2v3h1v1h3v2h-3v1h-1v3h-2V7h-1V6H8V4h3V3h1z"/>
+      <path fill="#fff7cb" d="M12 4h2v2h-2z"/>
+      <path fill="#fff" d="M3 2h1v2h2v1H4v2H3V5H1V4h2zm12 10h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/>
+    </g>
+  </svg>
+  <text x="50%" y="20" text-anchor="middle">在线制作</text>
+</svg>
