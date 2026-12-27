@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 24" width="112" height="96" shape-rendering="crispEdges">
+  <title>Avatar editor</title>
+  <path fill="#326cb0" d="M3 2h18v2h2v16h-2v2H3v-2H1V4h2z"/>
+  <path fill="#83cafe" d="M3 3h18v2h1v13h-1v2H3v-2H2V5h1z"/>
+  <path fill="#e0f6ff" d="M3 7h18v12H3z"/>
+  <path fill="#fff" d="M4 4h2v2H4zm3 0h2v2H7zm3 0h2v2h-2z"/>
+  <path fill="#734763" d="M7 10h1V9h8v1h1v7h-2v1H9v-1H7z"/>
+  <path fill="#ffca9b" d="M8 12h8v5H8z"/>
+  <path fill="#ee8b79" d="M8 10h8v1h-2v1h-2v-1h-2v2H8z"/>
+  <path fill="#454064" d="M9 13h2v2H9zm4 0h2v2h-2z"/>
+</svg>

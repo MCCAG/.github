@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 24" width="112" height="96" shape-rendering="crispEdges">
+  <title>FontsCompress</title>
+  <path fill="#ad5679" d="M3 2h18v2h2v16h-2v2H3v-2H1V4h2z"/>
+  <path fill="#ffc4cf" d="M3 3h18v2h1v13h-1v2H3v-2H2V5h1z"/>
+  <path fill="#fff5ef" d="M4 4h16v1h1v13h-1v1H4v-1H3V5h1z"/>
+  <path fill="#d15c82" fill-rule="evenodd" d="M6 17V9h2V7h2V5h4v2h2v2h2v8h-3v-3H9v3zm3-5h6V9h-2V8h-2v1H9z"/>
+</svg>
