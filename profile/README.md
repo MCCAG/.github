@@ -3,8 +3,10 @@
   <br>
   <a href="https://mccag.cn/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/night.svg">
-      <img src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/day.svg" width="336" alt="MCCAG · 我的世界头像生成器">
+      <source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/night.svg">
+      <source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/day.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/night-wide.svg">
+      <img src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/day-wide.svg" width="100%" alt="MCCAG · 我的世界头像生成器">
     </picture>
   </a>
 </p>
