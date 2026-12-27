@@ -1,21 +1,24 @@
 <p align="center">
+  <strong><a href="https://github.com/orgs/MCCAG/repositories">全部仓库</a></strong> · <a href="https://github.com/MCCAG/MCCAG-v4">编辑器</a> · <a href="https://github.com/MCCAG/MCCAG-v4-Api">API</a> · <a href="https://mccag.cn/">在线制作 ↗</a>
+  <br>
   <a href="https://mccag.cn/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/night.svg">
-      <img src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/day.svg" width="100%" alt="MCCAG · 湖边的像素小屋旁，蓝衣小人正向你挥手">
+      <img src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/day.svg" width="336" alt="MCCAG · 我的世界头像生成器">
     </picture>
   </a>
 </p>
 
-<h2 align="center">Minecraft&nbsp;Cute Avatar&nbsp;Generator</h2>
+<details>
+<summary>模型预览、使用指南与社区</summary>
 
 <p align="center">
-  <strong>我的世界头像生成器</strong> · 免费开源<br>
-  用玩家 ID、皮肤站角色名或一张皮肤 PNG，给自己换张头像，做个会挥手的表情。
+  <strong>MCCAG · Minecraft Cute Avatar Generator</strong><br>
+  输入玩家 ID 或上传皮肤，免费制作头像和 GIF 表情。
 </p>
 
 <p align="center">
-  <strong><a href="https://mccag.cn/">在线制作 ↗</a></strong> · <a href="https://mccag.cn/guide/">制作指南</a> · <a href="https://github.com/MCCAG/MCCAG-v4-Api#endpoints">API 文档</a>
+  <a href="https://mccag.cn/guide/">制作指南</a> · <a href="https://github.com/MCCAG/MCCAG-v4-Api#endpoints">API 文档</a>
 </p>
 
 <p align="center">
@@ -33,24 +36,24 @@
   <sub><a href="https://mccag.cn/zh/">中文</a> · <a href="https://mccag.cn/en/">English</a> · <a href="https://mccag.cn/ja/">日本語</a> · <a href="https://mccag.cn/ko/">한국어</a> · <a href="https://mccag.cn/fr/">Français</a> · <a href="https://mccag.cn/de/">Deutsch</a></sub>
 </p>
 
-## 开源项目
+**开发与部署**
 
 <p>
   <img align="middle" width="35" height="30" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/editor.svg" alt="">
   <strong><a href="https://github.com/MCCAG/MCCAG-v4">网页编辑器</a></strong> · <a href="https://github.com/MCCAG/MCCAG-v4#development">本地运行</a><br>
-  摆个 3D 姿势，选顶帽子，再把分享码发给朋友。换上两张不同的皮肤，就能做出一对同款头像。
+  调整姿势、服饰和背景，用分享码把造型发给朋友。
 </p>
 
 <p>
   <img align="middle" width="35" height="30" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/api.svg" alt="">
   <strong><a href="https://github.com/MCCAG/MCCAG-v4-Api">渲染 API</a></strong> · <a href="https://github.com/MCCAG/MCCAG-v4-Api#recipes">请求示例</a><br>
-  给聊天机器人或服务器插件加上头像功能。向自建的 Node.js 服务传入皮肤和参数，即可生成图片。
+  用 Node.js 给聊天机器人或服务器插件接入头像生成。
 </p>
 
 <p>
   <img align="middle" width="35" height="30" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/font.svg" alt="">
   <strong><a href="https://github.com/MCCAG/FontsCompress">FontsCompress</a></strong> · <a href="https://github.com/MCCAG/FontsCompress#使用方法">使用说明</a><br>
-  给网页里的像素字体瘦身。这个工具会扫描网页源码，只打包用到的字符，让字体加载得更快。
+  扫描网页源码，只打包用到的字符，减小字体文件。
 </p>
 
 <details>
@@ -61,9 +64,9 @@
 
 </details>
 
-## 一起改进 MCCAG
+**交流与反馈**
 
-想加哪种姿势或帽子？欢迎来 [QQ 交流群](https://qm.qq.com/q/apvmPE1Wes) 晒图、聊想法。也可以在 GitHub 上反馈 [网页问题](https://github.com/MCCAG/MCCAG-v4/issues) 或 [API 问题](https://github.com/MCCAG/MCCAG-v4-Api/issues)。
+[QQ 交流群](https://qm.qq.com/q/apvmPE1Wes) · [网页问题](https://github.com/MCCAG/MCCAG-v4/issues) · [API 问题](https://github.com/MCCAG/MCCAG-v4-Api/issues)
 
 反馈时请附上模型、复现步骤和截图。分享码可能包含玩家 ID、皮肤站地址和自定义文字，公开前记得检查。
 
@@ -72,3 +75,5 @@
 <p align="center">
   <sub><a href="https://space.bilibili.com/23785358/">Keishi</a>、<a href="https://github.com/Lonely-Sails/">LonelySail</a> 与社区贡献者 · <a href="https://afdian.com/a/Keishi/">请喝咖啡 ☕</a></sub>
 </p>
+
+</details>
