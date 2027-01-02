@@ -1,8 +1,9 @@
 <div align="center">
-  <a href="https://github.com/orgs/MCCAG/repositories" title="全部仓库"><img align="top" width="23%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-repos.svg" alt="全部仓库"></a>
-  <a href="https://github.com/MCCAG/MCCAG-v4" title="编辑器"><img align="top" width="23%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-editor.svg" alt="编辑器"></a>
-  <a href="https://github.com/MCCAG/MCCAG-v4-Api" title="API"><img align="top" width="23%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-api.svg" alt="API"></a>
-  <a href="https://mccag.cn/" title="在线制作"><img align="top" width="23%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-create.svg" alt="在线制作"></a>
+  <a href="https://github.com/MCCAG/MCCAG-v4" title="前端"><img align="top" width="17%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-editor.svg" alt="前端"></a>
+  <a href="https://github.com/MCCAG/MCCAG-v4-Api" title="API"><img align="top" width="17%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-api.svg" alt="API"></a>
+  <a href="https://github.com/MCCAG/MCCAG-Android" title="APP"><img align="top" width="17%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-app.svg" alt="APP"></a>
+  <a href="https://github.com/MCCAG/MCCAG-3D" title="3D"><img align="top" width="17%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-3d.svg" alt="3D"></a>
+  <a href="https://mccag.cn/" title="在线制作"><img align="top" width="24%" height="38" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/nav-create.svg" alt="在线制作"></a>
   <br>
   <a href="https://mccag.cn/">
     <picture>
@@ -15,15 +16,15 @@
 </div>
 
 <details>
-<summary>模型预览、使用指南与社区</summary>
+<summary>项目介绍、模型预览与交流反馈</summary>
 
 <p align="center">
   <strong>MCCAG · Minecraft Cute Avatar Generator</strong><br>
-  输入玩家 ID 或上传皮肤，免费制作头像和 GIF 表情。
+  制作 Minecraft 头像、动图和 3D 场景。
 </p>
 
 <p align="center">
-  <a href="https://mccag.cn/guide/">制作指南</a> · <a href="https://github.com/MCCAG/MCCAG-v4-Api#endpoints">API 文档</a>
+  <a href="https://mccag.cn/guide/">制作指南</a> · <a href="https://mccag.cn/?inspiration">灵感社区</a> · <a href="https://github.com/orgs/MCCAG/repositories">全部仓库</a>
 </p>
 
 <p align="center">
@@ -41,19 +42,39 @@
   <sub><a href="https://mccag.cn/zh/">中文</a> · <a href="https://mccag.cn/en/">English</a> · <a href="https://mccag.cn/ja/">日本語</a> · <a href="https://mccag.cn/ko/">한국어</a> · <a href="https://mccag.cn/fr/">Français</a> · <a href="https://mccag.cn/de/">Deutsch</a></sub>
 </p>
 
-**开发与部署**
+**项目与使用指南**
 
 <p>
   <img align="middle" width="35" height="30" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/editor.svg" alt="">
-  <strong><a href="https://github.com/MCCAG/MCCAG-v4">网页编辑器</a></strong> · <a href="https://github.com/MCCAG/MCCAG-v4#development">本地运行</a><br>
-  调整姿势、服饰和背景，用分享码把造型发给朋友。
+  <strong><a href="https://github.com/MCCAG/MCCAG-v4">前端</a></strong> · <a href="https://github.com/MCCAG/MCCAG-v4#development">本地运行</a><br>
+  在网页编辑器里调整姿势、服饰和背景。
 </p>
 
 <p>
   <img align="middle" width="35" height="30" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/api.svg" alt="">
-  <strong><a href="https://github.com/MCCAG/MCCAG-v4-Api">渲染 API</a></strong> · <a href="https://github.com/MCCAG/MCCAG-v4-Api#recipes">请求示例</a><br>
-  用 Node.js 给聊天机器人或服务器插件接入头像生成。
+  <strong><a href="https://github.com/MCCAG/MCCAG-v4-Api">API</a></strong> · <a href="https://github.com/MCCAG/MCCAG-v4-Api#endpoints">接口文档</a> · <a href="https://github.com/MCCAG/MCCAG-v4-Api#recipes">请求示例</a><br>
+  为聊天机器人或服务器插件接入头像生成。
 </p>
+
+<p>
+  <img align="middle" width="35" height="30" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/app.svg" alt="">
+  <strong><a href="https://github.com/MCCAG/MCCAG-Android">APP</a></strong> · <a href="https://github.com/MCCAG/MCCAG-Android/releases/latest">下载安卓版 APK</a><br>
+  用安卓手机或平板离线编辑，查看生成记录。
+</p>
+
+<p>
+  <img align="middle" width="35" height="30" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/3d.svg" alt="">
+  <strong><a href="https://github.com/MCCAG/MCCAG-3D">3D</a></strong> · <a href="https://github.com/MCCAG/MCCAG-3D#本地开发">本地开发</a><br>
+  在电脑上建模、布光，用关键帧制作动画。
+</p>
+
+<p>
+  <img align="middle" width="35" height="30" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/create.svg" alt="">
+  <strong><a href="https://mccag.cn/">在线制作</a></strong> · <a href="https://github.com/MCCAG/MCCAG-v4#sharing">分享造型</a><br>
+  输入玩家 ID 或上传皮肤，免费生成头像。
+</p>
+
+**配套工具**
 
 <p>
   <img align="middle" width="35" height="30" src="https://raw.githubusercontent.com/MCCAG/.github/main/profile/assets/font.svg" alt="">
@@ -69,11 +90,11 @@
 
 </details>
 
-**交流与反馈**
+**交流与反馈**　[QQ 交流群](https://qm.qq.com/q/apvmPE1Wes)
 
-[QQ 交流群](https://qm.qq.com/q/apvmPE1Wes) · [网页问题](https://github.com/MCCAG/MCCAG-v4/issues) · [API 问题](https://github.com/MCCAG/MCCAG-v4-Api/issues)
+提交问题　[前端](https://github.com/MCCAG/MCCAG-v4/issues) · [API](https://github.com/MCCAG/MCCAG-v4-Api/issues) · [APP](https://github.com/MCCAG/MCCAG-Android/issues) · [3D](https://github.com/MCCAG/MCCAG-3D/issues)
 
-反馈时请附上模型、复现步骤和截图。分享码可能包含玩家 ID、皮肤站地址和自定义文字，公开前记得检查。
+反馈时请注明设备、浏览器或应用版本，附上复现步骤和截图。分享码可能包含玩家 ID、皮肤站地址和自定义文字，公开前请先检查。
 
 ---
 

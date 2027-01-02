@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 24" width="112" height="96" shape-rendering="crispEdges">
+  <title>APP</title>
+  <g transform="translate(2 2)">
+    <path fill="#18536b" d="M5 0h10v1h2v18h-2v1H5v-1H3V1h2z"/>
+    <path fill="#31b5ab" d="M5 1h10v1h1v16h-1v1H5v-1H4V2h1z"/>
+    <path fill="#a0f6db" d="M5 1h3v1h4V1h3v1h1v1H5v13H4V2h1z"/>
+    <path fill="#145d71" d="M5 3h10v13H5z"/>
+    <path fill="#86f5cf" d="M6 4h8v11H6z"/>
+    <path fill="#f2ffdf" d="M6 4h8v2h-2v1H9v1H6zm2 13h4v1H8z"/>
+    <path fill="#147378" d="M7 9h2v2h2V9h2v3h-1v1H8v-1H7z"/>
+    <path fill="#26b79c" d="M8 12h4v1H8z"/>
+  </g>
+</svg>
